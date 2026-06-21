@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Father's Day Papa ❤️ | 2026</title>
+<meta name="description" content="Ek beta apne Papa ke liye — yaadon ka safar">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TAP TO BEGIN OVERLAY -->
+<div id="tapOverlay">
+  <div class="tap-inner">
+    <div class="tap-heart">❤️</div>
+    <h1>Papa</h1>
+    <p>Ek choti si duniya, sirf aapke liye</p>
+    <button id="tapBtn">Tap to Begin</button>
+  </div>
+</div>
+
+<!-- Music -->
+<audio id="bgMusic" src="assets/papa-meri-jaan.mp3" loop preload="auto"></audio>
+<button id="musicToggle" class="music-toggle" title="Music">🎵</button>
+
+<!-- Floating particles canvas -->
+<canvas id="particles"></canvas>
+
+<!-- Progress / nav dots -->
+<nav class="dotnav" id="dotnav"></nav>
+
+<!-- SECTION 1 : HERO -->
+<section class="section hero" id="hero">
+  <div class="glass-veil"></div>
+  <div class="hero-content">
+    <p class="eyebrow reveal">FATHER'S DAY · 2026</p>
+    <h1 class="hero-title">
+      <span class="line reveal">HAPPY FATHER'S DAY</span>
+      <span class="line gold reveal">PAPA ❤️</span>
+    </h1>
+    <p class="hero-line reveal">"Meri itni aukat shayad kabhi na ho ki main apni puri zindagi mei aapko utna de paun jitna aapne hume diya hai."</p>
+    <p class="hero-line reveal">"Chahe zindagi mei kitna bhi aage chala jaun… kuch cheezein kabhi replace nahi hoti."</p>
+    <p class="hero-line reveal">"Paisa phir kama lenge… Lekin Maa Papa ka saath… uski koi keemat nahi hoti."</p>
+    <p class="hero-line reveal">"Mere liye sabse zaruri cheez — aap aur mummy ka saath hai. Baaki sapne… milkar poore kar lenge."</p>
+    <a href="#safar" class="cta-btn reveal">Yaadon Ka Safar ↓</a>
+  </div>
+  <div class="scroll-hint">scroll</div>
+</section>
+
+<!-- SECTION 2 : YAADON KA SAFAR (chapters) -->
+<section class="section safar" id="safar">
+  <h2 class="section-title">Yaadon Ka Safar</h2>
+
+  <div class="chapter" data-chapter="1">
+    <div class="chapter-img">
+      <img src="assets/images/WhatsApp_Image_2026-06-21_at_2_38_52_PM__1_.jpeg" alt="Safar">
+    </div>
+    <div class="chapter-text">
+      <span class="chapter-tag">Chapter I — Safar</span>
+      <p>Bachpan mei bahut si cheezein samajh nahi aati… lekin waqt ke saath kuch chehre aur unki ahmiyat samajh aati hai.</p>
+    </div>
+  </div>
+
+  <div class="chapter reverse" data-chapter="2">
+    <div class="chapter-img">
+      <img src="assets/images/WhatsApp_Image_2026-06-21_at_2_38_52_PM.jpeg" alt="Sahara">
+    </div>
+    <div class="chapter-text">
+      <span class="chapter-tag">Chapter II — Sahara</span>
+      <p>Har ghar mei ek aisa vyakti hota hai… jo shayad sabse kam bolta hai… lekin sabse zyada sambhalta hai.</p>
+    </div>
+  </div>
+
+  <div class="chapter" data-chapter="3">
+    <div class="chapter-img">
+      <img src="assets/images/WhatsApp_Image_2026-06-21_at_2_00_20_PM.jpeg" alt="Aaj">
+    </div>
+    <div class="chapter-text">
+      <span class="chapter-tag">Chapter III — Aaj</span>
+      <p>Aaj jo bhi kar paa raha hoon… uski buniyad bahut pehle rakhi ja chuki thi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3 : MEMORY GALAXY -->
+<section class="section galaxy" id="galaxy">
+  <h2 class="section-title gold">Memory Galaxy</h2>
+  <p class="section-sub">Har photo ke peeche ek kahaani hai…</p>
+
+  <div class="galaxy-grid" id="galaxyGrid">
+    <!-- filled by JS with images + captions -->
+  </div>
+</section>
+
+<!-- SECTION 4 : THINGS I NEVER SAID -->
+<section class="section unsaid" id="unsaid">
+  <h2 class="section-title">Things I Never Said</h2>
+  <div class="cards-grid" id="unsaidCards">
+    <div class="unsaid-card"><span>❤️</span><p>Papa thank you.</p></div>
+    <div class="unsaid-card"><span>❤️</span><p>Har baar khud compromise karne ke liye.</p></div>
+    <div class="unsaid-card"><span>❤️</span><p>Har problem mei wall banke khade rehne ke liye.</p></div>
+    <div class="unsaid-card"><span>❤️</span><p>Kabhi pressure feel nahi hone diya.</p></div>
+    <div class="unsaid-card"><span>❤️</span><p>Jo main ban raha hoon usmei sabse bada role aapka hai.</p></div>
+  </div>
+</section>
+
+<!-- SECTION 5 : LETTER -->
+<section class="section letter" id="letter">
+  <div class="letter-paper">
+    <h2 class="letter-title">Ek Chhota Sa Sandesh</h2>
+    <div class="letter-body">
+      <p>Papa,</p>
+      <p>Bachpan mei lagta tha sab normal hai… lekin ab samajh aa raha hai ki jo kuch mila… uske peeche kitni mehnat thi.</p>
+      <p>Har baar aapne pehle humara socha. Agar aaj kuch kar paa raha hoon… toh woh aapki wajah se.</p>
+      <p>Dhanyavaad. Samman ke saath, aapka saath hi hamari sabse badi taqat hai.</p>
+      <p>Aage bhi bas itna hi chahiye— aap dono ka saath.</p>
+      <p class="signature">– Aapka Beta ❤️</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6 : STARS OF LESSONS -->
+<section class="section stars-section" id="stars">
+  <h2 class="section-title gold">Stars of Lessons</h2>
+  <div class="stars-sky" id="starsSky">
+    <div class="star" data-lesson="Aapne kabhi thakan nahi dikhayi. Har subah, naye josh ke saath.">⭐ Mehnat</div>
+    <div class="star" data-lesson="Waqt ki keemat aapse seekhi — discipline hi sabse badi taqat hai.">⭐ Discipline</div>
+    <div class="star" data-lesson="Har rishte mei izzat — yeh aapka sabse bada sabak hai.">⭐ Respect</div>
+    <div class="star" data-lesson="Family ke liye sab kuch — yeh hi aapki sabse badi pehchaan hai.">⭐ Family</div>
+    <div class="star" data-lesson="Bina bole, har zimmedari uthana — aapse seekha responsibility.">⭐ Responsibility</div>
+  </div>
+  <div class="star-popup" id="starPopup"></div>
+</section>
+
+<!-- FINAL SECTION -->
+<section class="section finale" id="finale">
+  <div class="finale-collage" id="finaleCollage"></div>
+  <div class="finale-text">
+    <p class="reveal">Zindagi mei bahut kuch mil sakta hai.</p>
+    <p class="reveal">Lekin Maa Papa ka saath… sabse bada vardaan hota hai.</p>
+    <h2 class="reveal gold">Happy Father's Day Papa ❤️</h2>
+    <p class="reveal">Thank You.</p>
+  </div>
+  <canvas id="confetti"></canvas>
+</section>
+
+<footer class="footer">Made with ❤️ for Papa — 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
